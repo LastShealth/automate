@@ -1,7 +1,7 @@
 #ifndef AUTOMATE
 #define AUTOMATE
 
-#define MAJORANT 15
+#define MAJORANT 20
 
 // en vrai cette structure est un peu inutile, on peut juste faire un tuple (malloc(konstante))
 typedef struct tache {
